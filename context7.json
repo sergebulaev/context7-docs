@@ -1,0 +1,15 @@
+{
+  "projectTitle": "Context7",
+  "description": "MCP server providing up-to-date library documentation to AI coding assistants like Claude Cursor VSCode eliminating hallucinated APIs and outdated code examples with REST API and TypeScript SDK",
+  "folders": ["docs"],
+  "excludeFolders": ["node_modules", ".git"],
+  "excludeFiles": ["LICENSE", "CHANGELOG.md"],
+  "rules": [
+    "Context7 is an MCP server that provides current documentation to LLMs",
+    "Add 'use context7' to prompts to fetch up-to-date docs",
+    "API keys are free at context7.com/dashboard",
+    "Two MCP tools: resolve-library-id and query-docs",
+    "Supports remote (HTTP) and local (stdio) transport modes",
+    "REST API base URL is https://context7.com/api"
+  ]
+}
